@@ -165,16 +165,24 @@ w1A2ZYmfGco,Graph an Exponential Function and Logarithmic Function,EL4,Parent & 
 Z9zLGlvWcBQ,Vertical Asymptotes and Domain of Logarithmic Functions,EL4,Parent & inverse,"Determining the domain and vertical asymptote of a logarithmic function, verified graphically."
 QAtzVrOBeR8,"Domain, Range, and Asymptote of y = -ln(x-6)",EL4,Transformations,"A worked example finding domain, range, and vertical asymptote for a transformed natural logarithm involving a horizontal shift and reflection."
 TuiNgzK0XpA,"Domain, Range, and Asymptote of y = -log₃(x)+4",EL4,Transformations,"A worked example finding domain, range, and vertical asymptote for a transformed logarithm involving a vertical shift and reflection."
+rhKEpY_K6gM,Graphing Log Functions by Hand: y=log_4(x),EL4,Parent & inverse,"Graphs y = log_4(x) by hand from a table: the x-intercept at (1, 0), the vertical asymptote x = 0, and why there is no horizontal asymptote."
+Tb8EoXjDf_0,Graphing Log Functions by Hand: y=2log_(3)(x+1)-3,EL4,Transformations,"Graphs a transformed log function by hand: shift the asymptote first, then move key points for the stretch and shifts."
 X_y9kQr7NRU,Expand Logarithmic Expressions (Ex 1),EL5,Properties expand condense,Using the properties of logarithms to expand a logarithmic expression as much as possible.
 QMxrT-CWaTQ,Expand a Logarithm Containing a Radical,EL5,Properties expand condense,"Expanding a logarithmic expression that contains a radical, using the power property to handle the fractional exponent."
+MiRnFiyX07M,Ex 1: Combine a Logarithmic Expression Into One Logarithm,EL5,Properties expand condense,Condenses a sum and difference of logarithms into a single logarithm by running the properties backward.
+9kKg19s5b78,Logarithms: Change of Base Formula,EL5,Properties expand condense,"Explains the change of base formula, log_b(a) = ln(a)/ln(b), and why it works."
 zJjBuKoywXc,Solve an Exponential Equation Using Logarithms,EL6,Solving equations,Solving an exponential equation by taking the logarithm of both sides and using the power property to isolate the variable.
 wRI6CMYjxPc,Solve an Exponential Equation with Logarithms — Variable on Both Sides,EL6,Solving equations,Solving an exponential equation where the variable appears in exponents on both sides of the equation.
 eDDAqsiLNyE,Solve a Basic Exponential Equation with Base Ten Using the Logarithm Definition,EL6,Solving equations,Solving an exponential equation by rewriting it in logarithmic form using the definition from EL3.
 -RMmLUHAlj0,Solve a Basic Exponential Equation with Base e Using the Logarithm Definition,EL6,Solving equations,Solving a base-e exponential equation using the natural logarithm and the log/exponential definition.
 rDg4R9treO4,Solve a Basic Logarithmic Equation by Writing It in Exponential Form,EL6,Solving equations,Solving a logarithmic equation by converting it to exponential form and solving algebraically.
+-KvRZmGAI5I,Ex 1: Solve Exponential Equations Using Like Bases - No Logarithms,EL6,Solving equations,"Solves exponential equations by writing both sides as powers of the same base and setting the exponents equal, with no logarithms needed."
 KCDtss0pT_c,"Exponential Growth Function: Population, Base e",EL7,Population decay,Building and evaluating a continuous population growth model using base e.
 SbIydBmJePE,Evaluate a Given Exponential Function to Predict a Future Population,EL7,Population decay,Evaluating an exponential growth model to make a future population prediction.
 sfoKCgRcAs0,Compounded Interest Problems: Solving for Time,EL7,Finance,"Solving compound interest problems for the time variable, including using a graphing calculator's time-value-of-money solver."
+BlCTIa073D8,Newton's Law of Cooling Application: A Cup of Soup is Cooling,EL7,Population decay,"Uses Newton's Law of Cooling to model a cooling cup of soup, and explains the room temperature, starting temperature, and rate constant."
+1WqHR6RzURU,Annual Depreciation of a New Car: Find the Future Value,EL7,Finance,Models the value of a car that loses a fixed percent each year with A(t) = P(1 - r)^t and finds its future value.
+S0ssoKEi-mc,Exponential Decay App (y=ab^t) - Given Half Life,EL7,Population decay,"Builds and uses a half-life model, A(t) = A_0(1/2)^(t/h), to find the amount remaining after a given time."
 MYD_CuUtqeM,Graph a Transformation of the Tangent Function (Period and Horizontal Shift),PF2,Tangent cotangent,"Finding the period and horizontal shift of a transformed tangent function, then graphing it."
 -pi-9h8Oh5k,Graphing a Transformation of the Cotangent Function,PF2,Tangent cotangent,Graphing a cotangent function with a different period and a vertical stretch.
 OlojpsQ3oGY,Determine the Key Characteristics and Graph a Transformation of the Secant Function,PF2,Secant cosecant,"Finding all key characteristics — domain, range, period, and asymptotes — of a transformed secant function, then graphing one full period."
